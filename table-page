@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timings &amp; Prices | MediCare</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>MediCare Pharmacy &amp; Clinic</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="table.html">Timings &amp; Prices</a>
+      <a href="form.html">Book Appointment</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- tables will be added here -->
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MediCare Pharmacy &amp; Clinic | Applications of ICT Project</p>
+  </footer>
+</body>
+</html>
