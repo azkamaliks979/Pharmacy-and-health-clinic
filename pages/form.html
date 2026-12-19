@@ -42,7 +42,11 @@
         <label for="date">Preferred Date</label>
         <input id="date" name="date" type="date" required>
         <small id="dateError"></small>
-
+<fieldset>
+          <legend>Visit Type</legend>
+          <label><input type="radio" name="visit" value="In-Person" checked> In-Person</label>
+          <label><input type="radio" name="visit" value="Telehealth"> Telehealth</label>
+        </fieldset>
         <button type="submit">Book Appointment</button>
       </form>
       <div id="confirmation"></div>
