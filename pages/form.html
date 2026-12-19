@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | MediCare</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>MediCare Pharmacy &amp; Clinic</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="table.html">Timings &amp; Prices</a>
+      <a href="form.html">Book Appointment</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Book an Appointment</h2>
+      <form id="appointmentForm" novalidate>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" required>
+        <small id="nameError"></small>
+
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" required>
+        <small id="emailError"></small>
+
+        <label for="department">Department</label>
+        <select id="department" name="department" required>
+          <option value="">Select department</option>
+          <option value="General Physician">General Physician</option>
+          <option value="Pediatrics">Pediatrics</option>
+          <option value="Dermatology">Dermatology</option>
+          <option value="Dentistry">Dentistry</option>
+        </select>
+        <small id="departmentError"></small>
+
+        <label for="date">Preferred Date</label>
+        <input id="date" name="date" type="date" required>
+        <small id="dateError"></small>
+
+        <button type="submit">Book Appointment</button>
+      </form>
+      <div id="confirmation"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MediCare Pharmacy &amp; Clinic | Applications of ICT Project</p>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
