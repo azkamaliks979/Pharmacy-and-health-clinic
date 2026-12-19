@@ -17,7 +17,7 @@ The website lets visitors check doctor timings and medicine prices, and request 
 - About Us (pages/about.html)
 
 ## Live Site
-Link will be added after deployment
+https://azkamaliks979.github.io/Pharmacy-and-health-clinic/ 
 
 ## Project Board
-Link will be added here.
+https://github.com/azkamaliks979/Pharmacy-and-health-clinic/projects
