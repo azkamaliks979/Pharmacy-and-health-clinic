@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | MediCare</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>MediCare Pharmacy &amp; Clinic</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="table.html">Timings &amp; Prices</a>
+      <a href="form.html">Book Appointment</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Book an Appointment</h2>
+      <figure>
+        <img src="../imagesclinic.jpg" alt="MediCare pharmacy and health clinic" style="width:100%;max-height:240px;object-fit:cover;">
+        <figcaption>MediCare Pharmacy &amp; Clinic reception and consultation desk.</figcaption>
+      </figure>
+      <form id="appointmentForm" novalidate>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" required>
+        <small id="nameError" aria-live="polite"></small>
+
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" required>
+        <small id="emailError" aria-live="polite"></small>
+
+        <label for="department">Department</label>
+        <select id="department" name="department" required>
+          <option value="">Select department</option>
+          <option value="General Physician">General Physician</option>
+          <option value="Pediatrics">Pediatrics</option>
+          <option value="Dermatology">Dermatology</option>
+          <option value="Dentistry">Dentistry</option>
+        </select>
+        <small id="departmentError" aria-live="polite"></small>
+
+        <label for="date">Preferred Date</label>
+        <input id="date" name="date" type="date" required>
+        <small id="dateError" aria-live="polite"></small>
+<fieldset>
+  <label for="notes">Symptoms or Notes (Optional)</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="e.g., prescription refill or checkup"></textarea>
+          <legend>Visit Type</legend>
+          <label><input type="radio" name="visit" value="In-Person" checked> In-Person</label>
+          <label><input type="radio" name="visit" value="Telehealth"> Telehealth</label>
+        </fieldset>
+        <button type="submit">Book Appointment</button>
+      </form>
+      <div id="confirmation" role="status" aria-live="polite"></div>
+      <h3>Available Doctors</h3>
+      <ul>
+        <li>Dr. Ayesha Khan — General Physician (Mon - Sat, 9:00 AM - 1:00 PM) — ayesha.khan@medicare.pk</li>
+        <li>Dr. Bilal Ahmed — Pediatrics (Mon, Wed, Fri, 2:00 PM - 6:00 PM) — bilal.ahmed@medicare.pk</li>
+        <li>Dr. Sara Malik — Dermatology (Tue, Thu, 11:00 AM - 3:00 PM) — sara.malik@medicare.pk</li>
+        <li>Dr. Usman Raza — Dentistry (Mon - Fri, 4:00 PM - 8:00 PM) — usman.raza@medicare.pk</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MediCare Pharmacy &amp; Clinic | Applications of ICT Project</p>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
