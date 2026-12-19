@@ -27,11 +27,11 @@
       <form id="appointmentForm" novalidate>
         <label for="name">Full Name</label>
         <input id="name" name="name" type="text" required>
-        <small id="nameError"></small>
+        <small id="nameError" aria-live="polite"></small>
 
         <label for="email">Email Address</label>
         <input id="email" name="email" type="email" required>
-        <small id="emailError"></small>
+        <small id="emailError" aria-live="polite"></small>
 
         <label for="department">Department</label>
         <select id="department" name="department" required>
@@ -41,19 +41,21 @@
           <option value="Dermatology">Dermatology</option>
           <option value="Dentistry">Dentistry</option>
         </select>
-        <small id="departmentError"></small>
+        <small id="departmentError" aria-live="polite"></small>
 
         <label for="date">Preferred Date</label>
         <input id="date" name="date" type="date" required>
-        <small id="dateError"></small>
+        <small id="dateError" aria-live="polite"></small>
 <fieldset>
+  <label for="notes">Symptoms or Notes (Optional)</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="e.g., prescription refill or checkup"></textarea>
           <legend>Visit Type</legend>
           <label><input type="radio" name="visit" value="In-Person" checked> In-Person</label>
           <label><input type="radio" name="visit" value="Telehealth"> Telehealth</label>
         </fieldset>
         <button type="submit">Book Appointment</button>
       </form>
-      <div id="confirmation"></div>
+      <div id="confirmation" role="status" aria-live="polite"></div>
       <h3>Available Doctors</h3>
       <ul>
         <li>Dr. Ayesha Khan — General Physician (Mon - Sat, 9:00 AM - 1:00 PM) — ayesha.khan@medicare.pk</li>
